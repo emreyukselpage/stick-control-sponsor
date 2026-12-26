@@ -1,8 +1,8 @@
-Privacy Policy — Stick Control 3D
+Privacy Policy — Davul Egzersizleri 3D (Drum Exercises 3D)
 
 Last updated: 2026
 
-Stick Control 3D ("the App") respects your privacy.
+Davul Egzersizleri 3D / Drum Exercises 3D ("the App") respects your privacy.
 
 1. Data Collection & Local Storage
 
